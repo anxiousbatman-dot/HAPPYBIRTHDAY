@@ -1,0 +1,449 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Hiba 🌿✨</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kodchasan:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #e0f2f1 0%, #ffffff 50%, #e8f5e9 100%);
+        color: #2d4635;
+        line-height: 1.6;
+        overflow-x: hidden; /* Prevent horizontal scroll from soot sprites */
+    }
+
+    /* Titles Use Kodchasan Font */
+    h1, h2, h3, .day-time {
+        font-family: 'Kodchasan', sans-serif;
+        font-weight: 700;
+    }
+
+    header {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px;
+        background: linear-gradient(rgba(255,255,255,0.4), rgba(255,255,255,0.7)),
+                    url('totoro-bg.jpg') center/cover no-repeat;
+    }
+
+    h1 {
+        font-size: 4.5rem;
+        color: #2f5d3b;
+        text-shadow: 2px 2px 10px rgba(255,255,255,0.9), 0 0 5px #7caf8b;
+        margin-bottom: 20px;
+        animation: grow_shrink 2s ease-in-out infinite;
+    }
+
+    .subtitle {
+        font-size: 1.5rem;
+        font-weight: 600;
+        background: rgba(255, 255, 255, 0.85);
+        color: #1b5e20;
+        padding: 20px 30px;
+        border-radius: 50px;
+        max-width: 750px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .totoro {
+        width: 250px;
+        margin: 20px 0;
+        animation: float 4s ease-in-out infinite, sway 6s ease-in-out infinite;
+    }
+
+    /* ANIMATIONS */
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+    }
+    @keyframes sway {
+        0%, 100% { transform: rotate(-3deg); }
+        50% { transform: rotate(3deg); }
+    }
+    @keyframes grow_shrink {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.02); }
+    }
+
+    section {
+        max-width: 1100px;
+        margin: 50px auto;
+        padding: 0 25px;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.95);
+        padding: 40px;
+        border-radius: 35px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+        margin-bottom: 40px;
+        border: 2px solid #e0f2f1;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 45px rgba(124, 175, 139, 0.15);
+    }
+
+    h2 {
+        font-size: 2.2rem;
+        margin-bottom: 25px;
+        color: #1b5e20;
+        border-bottom: 3px solid #7caf8b;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+
+    /* 📸 THE NEW DYNAMIC GALLERY WALL 📸 */
+    .gallery-wall {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        grid-auto-rows: 220px;
+        gap: 20px;
+        margin: 30px 0;
+    }
+
+    .gallery-item {
+        overflow: hidden;
+        border-radius: 25px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        position: relative;
+        transition: all 0.4s ease;
+        border: 4px solid #fff;
+    }
+    
+    .gallery-item:hover {
+        transform: scale(1.05) rotate(1.5deg); /* Dynamic tilt & zoom */
+        z-index: 5;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    }
+
+    .gallery-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+    .gallery-item:hover .gallery-img {
+        transform: scale(1.1); /* Slight zoom on image itself */
+    }
+
+    /* Varying grid sizes for dynamic layout */
+    .g-large { grid-column: span 2; grid-row: span 2; }
+    .g-tall { grid-row: span 2; }
+    .g-wide { grid-column: span 2; }
+
+    /* Timeline & Plan Improvements */
+    .timeline {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .event {
+        background: #e8f5e9;
+        padding: 18px 25px;
+        border-radius: 18px;
+        transition: 0.3s;
+        border: 2px solid transparent;
+        display: flex;
+        align-items: center;
+    }
+    .event:hover {
+        border-color: #a5d6a7;
+        background: #fff;
+        transform: scale(1.02);
+    }
+    .event .day-time {
+        color: #2e7d32;
+        font-size: 1.2rem;
+        margin-right: 15px;
+        white-space: nowrap;
+    }
+    .event-icon {
+        font-size: 1.5rem;
+        margin-right: 15px;
+    }
+
+    /* Gift/Meme Section Dynamic elements */
+    #gifthint {
+        font-size: 1.3rem; 
+        color: #5a8d68; 
+        font-weight: 600;
+        background: #fff8e1;
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 99px;
+        border: 2px dashed #9cc9a7;
+        margin: 15px 0;
+    }
+    .meme-photo {
+        max-width: 320px;
+        width: 100%;
+        border-radius: 20px;
+        border: 6px solid #fff;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+    }
+    .meme-photo:hover { transform: rotate(-5deg); }
+
+    .reveal-btn {
+        display: block;
+        margin: 20px auto;
+        font-family: 'Kodchasan', sans-serif;
+        background: #2e7d32;
+        color: white;
+        border: none;
+        padding: 18px 35px;
+        border-radius: 999px;
+        font-size: 1.1rem;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .reveal-btn:hover {
+        background: #1b5e20;
+        transform: scale(1.05);
+    }
+
+    #surprise {
+        display: none;
+        margin-top: 25px;
+        text-align: left;
+        font-size: 1.2rem;
+        color: #365e43;
+        background: #fff;
+        padding: 30px;
+        border-radius: 25px;
+        border: 1px solid #d7ebdc;
+        line-height: 1.9;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    footer {
+        text-align: center;
+        padding: 50px 20px;
+        color: #4d6b56;
+        font-size: 1rem;
+        font-weight: 600;
+        border-top: 1px solid #d7ebdc;
+    }
+
+    /* Soot Sprites Floating effect */
+    .soot-sprite {
+        position: fixed;
+        width: 25px;
+        height: 25px;
+        background: #000;
+        border-radius: 50%;
+        opacity: 0.3;
+        pointer-events: none;
+        z-index: -1;
+    }
+    .soot-1 { top: 10%; left: 5%; animation: wander 20s infinite alternate; }
+    .soot-2 { top: 40%; right: 10%; animation: wander 25s infinite alternate-reverse; }
+    .soot-3 { bottom: 15%; left: 15%; animation: wander 18s infinite reverse; }
+
+    @keyframes wander {
+        0% { transform: translate(0, 0); }
+        100% { transform: translate(50vw, -20vh); }
+    }
+
+    /* RESPONSIVENESS */
+    @media (max-width: 768px) {
+        h1 { font-size: 3rem; }
+        .subtitle { font-size: 1.1rem; }
+        .gallery-wall { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); grid-auto-rows: 140px; }
+        .g-large { grid-column: span 1; grid-row: span 1; } /* Disable complexity on small screens */
+        .g-tall { grid-row: span 1; }
+        .g-wide { grid-column: span 1; }
+        .event { flex-direction: column; align-items: start; gap: 5px; }
+        .event .day-time { margin-right: 0; margin-bottom: 5px; }
+        .event-icon { margin-right: 8px; font-size: 1.2rem; }
+    }
+</style>
+</head>
+<body>
+
+<div class="soot-sprite soot-1"></div>
+<div class="soot-sprite soot-2"></div>
+<div class="soot-sprite soot-3"></div>
+
+<header>
+    <img src="totoro.png" alt="Totoro" class="totoro">
+    <h1>Happy Birthday, Hiba! 🌿✨</h1>
+    <p class="subtitle">
+        “People come into your life for a reason, a season, or a lifetime.”💚
+    </p>
+</header>
+
+<section>
+    <div class="card" style="text-align:center;">
+        <h2>⏳ The Magical Countdown 🍃</h2>
+        <p id="countdown" style="font-size: 2.2rem; font-weight: bold; color: #2e7d32; text-shadow: 0 0 10px #7caf8b;">
+            Loading magical clock... 🌿
+        </p>
+    </div>
+
+    <div class="card" style="text-align:center;">
+        <h2>💌 A Little Letter For Hiba 💚</h2>
+        <p style="font-size: 1.3rem; font-weight: 600; margin-bottom: 25px; color: #1b5e20;">
+            u are away now but u best believe we will have the best day once u are back! ✈️💨
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>📸 Hiba’s Gallery Wall (Best Memories!) ✨</h2>
+        <p style="text-align:center; margin-bottom: 20px;"
+        <div class="gallery-wall">
+            <div class="gallery-item g-large">
+                <img src="our-photo.jpg" alt="Memory Large" class="gallery-img">
+            </div>
+            
+            <div class="gallery-item g-tall">
+                <img src="gallery2.jpg" alt="Memory Tall" class="gallery-img">
+            </div>
+
+            <div class="gallery-item">
+                <img src="gallery3.jpg" alt="Memory Square 1" class="gallery-img">
+            </div>
+
+            <div class="gallery-item">
+                <img src="gallery4.jpg" alt="Memory Square 2" class="gallery-img">
+            </div>
+
+            <div class="gallery-item g-wide">
+                <img src="gallery5.jpg" alt="Memory Wide" class="gallery-img">
+            </div>
+
+            <div class="gallery-item">
+                <img src="gallery6.jpg" alt="Memory Square 3" class="gallery-img">
+            </div>
+        </div>
+    </div>
+
+    <div class="card" style="text-align: center;">
+        <h2>🎁 Waiting For You Back Home...</h2>
+        <p style="font-size: 1.25rem; margin-bottom: 15px; color: #2d4635; font-weight: 600;">
+            Expect to have the best gift yet from me once u are back!
+        </p>
+        
+        <div id="gifthint">
+             (Still hand made, don't get too excited girl 🤫 hint: not a bugatti)
+        </div>
+        
+        <div style="margin-top: 25px;">
+            <img src="meme.png" alt="Birthday Meme" class="meme-photo">
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🌸 Our Special Day Itinerary (Once You're Back!)</h2>
+        <div class="timeline">
+            <div class="event">
+                <span class="day-time">07:30 AM</span> 
+                <span class="event-icon">👋</span> 
+                <span>Meet up, big hugs! 💕</span>
+            </div>
+
+            <div class="event">
+                <span class="day-time">09:00 AM</span>
+                <span class="event-icon">🐴</span> 
+                <span>Horse riding (Photo ops begin!)</span>
+            </div>
+
+            <div class="event">
+                <span class="day-time">10:00 AM</span>
+                <span class="event-icon">📸</span> 
+                <span>Finish riding, take *even more* pics </span>
+            </div>
+
+            <div class="event">
+                <span class="day-time">12:00 PM</span>
+                <span class="event-icon">🏡</span> 
+                <span>Head home and relax</span>
+            </div>
+
+            <div class="event">
+                <span class="day-time">15:00 PM</span>
+                <span class="event-icon">🚗</span> 
+                <span>Round two! Head out for the afternoon</span>
+            </div>
+
+            <div class="event">
+                <span class="day-time">16:00 PM</span>
+                <span class="event-icon">☕</span> 
+                <span>Biwai foractivity and coffee plus gift! 🎁</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🌟 One Last Surprise</h2>
+        <button class="reveal-btn" onclick="showSurprise()">
+            Click Here, Birthday Girl 🎂
+        </button>
+
+        <div id="surprise">
+            <strong>Happy birthday Hiba 🤍🤍🤍</strong><br><br>
+            I hope this year brings you everything you’ve been hoping for. You deserve days that feel peaceful, people who show up for you consistently, and moments that make you feel genuinely happy without anxiety.<br><br>
+            I’m really glad you’re in my life, and I hope today feels special and full of pictures and fun. May this new year be kinder to you.<br><br>
+            <strong>Happy birthday again 🤍</strong>
+        </div>
+    </div>
+</section>
+
+<footer>
+    Made with love ✨🌳
+</footer>
+
+<script>
+function showSurprise() {
+    document.getElementById('surprise').style.display = 'block';
+}
+
+// Countdown to May 20, 2026 (JavaScript Month 4 = May)
+const birthdayDate = new Date(2026, 4, 20, 0, 0, 0);
+
+function updateCountdown() {
+    const now = new Date();
+    const difference = birthdayDate - now;
+    const countdown = document.getElementById('countdown');
+
+    if (difference <= 0) {
+        countdown.innerHTML = '🎉 Happy Birthday Hiba! Today is your magical day! 🌿✨';
+        return;
+    }
+
+    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((difference / (1000 * 60)) % 60);
+    const seconds = Math.floor((difference / 1000) % 60);
+
+    countdown.innerHTML =
+        `${days}d 🌱 ${hours}h 🍃 ${minutes}m 🌿 ${seconds}s ✨`;
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+</script>
+
+</body>
+</html>
+
